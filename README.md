@@ -1,4 +1,4 @@
-## Hi there 👋, my name is BI, nickname is RENG.
+## Hi there 👋, my name is Bi, nickname is RENG.
 I'm a BE developer. I'm currently working on this page.
 
 ## 🌐 Socials:
